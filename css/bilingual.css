@@ -1,0 +1,26 @@
+.article-toc { margin-bottom: 20px; padding: 14px 17px; border: 1px solid var(--line); border-radius: 9px; background: var(--paper); }
+.article-toc ul { display: flex; flex-wrap: wrap; gap: 4px 16px; padding: 0; margin: 7px 0 0; list-style: none; }
+.article-toc a { font-size: .88rem; }
+.bilingual { font-size: 1rem; line-height: 1.82; }
+.bilingual [lang="en"] { color: var(--muted); font-family: Georgia, "Times New Roman", serif; }
+.bilingual h2 > span, .bilingual h3 > span, .bilingual figcaption > span { display: block; }
+.bilingual h2 [lang="en"], .bilingual h3 [lang="en"] { margin-top: 4px; font-size: .82em; }
+.bilingual section { scroll-margin-top: 16px; }
+.bilingual section > h2 { margin: 28px 0 9px; padding-top: 17px; border-top: 2px solid #6581e1; font-size: clamp(1.3rem, 4vw, 1.75rem); }
+.bilingual h3 { margin: 12px 0 0; font-size: 1.19rem; }
+.bilingual .pair { padding-block: 10px; }
+.bilingual .pair + .pair:not(h3, blockquote) { border-top: 1px solid var(--line); }
+.bilingual p, .bilingual blockquote { margin: 0; }
+.bilingual .pair > p + p, .bilingual .pair > blockquote + blockquote { margin-top: 7px; }
+.bilingual blockquote > p { white-space: pre-line; }
+.bilingual .quotation { margin-block: 7px; padding-inline: 13px; background: var(--pale); border-inline-start: 3px solid #6581e1; }
+.bilingual ol, .bilingual ul { margin-block: 4px; padding-inline-start: 1.55rem; }
+.bilingual li::marker { color: var(--accent); }
+.bilingual img { display: block; border: 1px solid var(--line); border-radius: 6px; }
+.bilingual figcaption { margin-top: 6px; color: var(--muted); font-size: .88rem; }
+.bilingual mark { color: inherit; background: #fce7a3; }
+@media print {
+  .article-toc { display: none; }
+  .bilingual .pair, .bilingual figure { break-inside: avoid; }
+  .bilingual h2, .bilingual h3 { break-after: avoid; }
+}
